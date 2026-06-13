@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
 .header {
     display: flex;
     background-color: #3f556b;
@@ -11,6 +15,8 @@
     padding: 20px;
     justify-content: space-between;
 }
+
+he
 
 .header-link {
     display: flex;
@@ -51,4 +57,53 @@ button {
 img {
     height: 200px;
     width: 200px;
+    border-radius: 6%;
 }
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 25px;
+    margin: 20px 20px;
+}
+
+.subtext-with-image {
+    display: flex;
+    display: column;
+    justify-content: center;
+    padding: 20px;
+
+}
+
+.subtext-with-image .box {
+    width: 250px;
+}
+
+.blockquote {
+    height: 25vh;
+    padding: 20px;
+    background-color: bisque;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.blockquote p {
+    width: 400px;
+    font-size: 22px;
+}
+
+.blockquote cite {
+    font-weight: bold;
+}
+
+.testimonial {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+
+
