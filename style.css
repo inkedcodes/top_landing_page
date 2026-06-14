@@ -16,7 +16,6 @@ body {
     justify-content: space-between;
 }
 
-he
 
 .header-link {
     display: flex;
@@ -91,11 +90,12 @@ img {
 }
 
 .blockquote p {
-    width: 400px;
+    width: 500px;
     font-size: 22px;
 }
 
 .blockquote cite {
+    margin-top: 10px;
     font-weight: bold;
 }
 
@@ -103,6 +103,31 @@ img {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
+}
+
+.footer {
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px ;
+    align-items: center;
+}
+
+.footer .content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80vw;
+    height: 80px;
+    background-color: #3882F6;
+    color: white;
+    border-radius: 10px;
+}
+
+.footer-button {
+    background-color: #3882F6;
+    border-style: solid;
+    border-color: #f9faf8;
 }
 
 
